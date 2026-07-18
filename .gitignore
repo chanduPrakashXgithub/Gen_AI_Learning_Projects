@@ -1,0 +1,33 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training output and local ML caches
+.cache/
+hf_cache/
+checkpoint-*/
+pegasus_samsum/
+logs/
+runs/
+wandb/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Editor/OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
