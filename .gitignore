@@ -31,3 +31,20 @@ wandb/
 .idea/
 .DS_Store
 Thumbs.db
+# Local datasets and reference material (keep notebooks, not source data)
+imdb_moview_review_datasetzip/
+1 - A Game of Thrones.txt/
+
+# Local workspace configuration
+.agents/
+
+# Additional notebook and ML artifacts
+*.nbconvert.ipynb
+mlruns/
+outputs/
+models/
+*.h5
+*.keras
+*.pt
+*.pth
+*.ckpt
